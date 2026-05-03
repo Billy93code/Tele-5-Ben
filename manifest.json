@@ -1,0 +1,29 @@
+{
+  "id": "/",
+  "name": "HiddenLeaf",
+  "short_name": "קנאביס מרכז",
+  "description": "מידע כללי על HiddenLeaf עם כיוונים לפי עיר, שאלות נפוצות ועמודי מידע שימושיים.",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "background_color": "#07111d",
+  "theme_color": "#07111d",
+  "orientation": "portrait-primary",
+  "categories": ["education", "medical", "reference"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
